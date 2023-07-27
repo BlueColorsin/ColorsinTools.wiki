@@ -25,3 +25,26 @@ function onCreatePost()
    Tools.addObjectsByTable(otherSprites, {false})
 end
 ```
+
+## Dir
+sort for directory this value is put together with the image arg in both `makeObject()` and `makeAnimObject()`  
+lets say that your images for your stage is at the directory `mods/SayGexFULLWEEK/images/stageSprites/SayGex/wow.png`  
+you would set your directory too `stageSprites/SayGex/` then boom, no needing to type out the directory every time
+
+## BeatEvents, StepEvents, SectionEvents
+These 3 functions are a replacement to needing to do 
+```lua
+if curStep == 20 then debugPrint("Kys boyfriend") end
+```
+the way that you actually use these is pretty simple 
+```lua
+Tools.BeatEvents = {
+[20] = function()
+   debugPrint("Kys boyfriend")
+end,
+[30] = function()
+   debugPrint("Oh shit he actually killed himself")
+end
+}
+```
+Tools.BeatEvents can be switched with Tools.StepEvents or Tools.SectionEvents
