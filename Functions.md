@@ -4,8 +4,6 @@
 
 This is addLuaSprite() combined with makeGraphic() but it can be used for both Graphic making and images
 
-***
-
 ### string:tag
 This is what your sprite will be called by in lua and haxe  
 You can only have one of a tag so make sure you don't have many of the same tags
@@ -23,3 +21,5 @@ This is a lua table that is used to define the makeGraphic() args
 [2] = height:float   
 [3] = color:string   
 > EX: {750, 320}    
+
+***
