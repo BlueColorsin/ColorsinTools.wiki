@@ -24,7 +24,7 @@ This is a lua table that is used to define the makeGraphic() args
 
 ***
 
-## Tools.makeObjectAnim(self, tag, image, XY, spriteType)
+## Tools:makeObjectAnim(self, tag, image, XY, spriteType)
 
 !!This is a self function!! 
 
@@ -46,3 +46,4 @@ This is not really needed most of the time so you can just leave it out alot of 
 but if your sprite is a texture atlas put the words "tex" there
 
 ***
+
