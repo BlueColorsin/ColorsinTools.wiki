@@ -20,6 +20,7 @@ This is a lua table that is used to define the makeGraphic() args
 [1] = width:float   
 [2] = height:float   
 [3] = color:string   
-> EX: {750, 320}    
+> EX: {750, 320, "277d52"}    
 
 ***
+
