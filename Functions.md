@@ -105,3 +105,6 @@ how long it will last
 a ease in the flxTween library
 
 ***
+Tools.RNG() | Returns a random string using math.random()
+
+Tools.test | Used to test if the script has worked
