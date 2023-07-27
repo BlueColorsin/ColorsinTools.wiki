@@ -64,9 +64,25 @@ flips the sprite if true
 ### number:objectOrder
 sets the object order of the tag 
 ### string:setCamera
-sets the camera to the string
-there 3 cameras 
-`game, hud, other`
+sets the camera to one of the 3 cameras `game, hud, other`
 
 ***
 
+## Tools.addObjectsByTable(input, onTop)
+adds sprites via a For I = Loop and a table   
+### table:input 
+you input a table  
+I recommend that it is Tools.Sprites or one made with Tools.Table_SetTo 
+### table:onTop
+this is a table that is used to set all of the values n` shit  
+How do you know which one is which tho?  
+```lua
+Tools:makeObject("blackObject1", nil, {500, 120}, {100, 100, "000000"}) -- 1
+Tools:makeObject("blackObject2", nil, {600, 220}, {100, 100, "000000"}) -- 2
+Tools:makeObject("num0", "num0", {500, 200}) -- 3 
+
+Tools:makeObject("num1", "num1", {700, 500}) -- 4
+Tools.setObjectParams('num1', {5,5}, {1.2, 1.2}, true, 2, 'game') -- 5
+
+Tools.addObjectsByTable(Tools.Sprites, {true, true, false, true, true})
+``` it is ordered by what sprites are made first 
