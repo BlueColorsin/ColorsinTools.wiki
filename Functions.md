@@ -85,4 +85,21 @@ Tools:makeObject("num1", "num1", {700, 500}) -- 4
 Tools.setObjectParams('num1', {5,5}, {1.2, 1.2}, true, 2, 'game') -- 5
 
 Tools.addObjectsByTable(Tools.Sprites, {true, true, false, true, true})
-``` it is ordered by what sprites are made first 
+```
+it is ordered by what sprites are made first 
+
+***
+
+## Tools:flashObj(tag, startEndVal, time, ease)
+wanna flash a object?, here is a function for it 
+### string:tag
+what object you want to be flashed
+### table:startEndVal
+[1] = starting Alpha   
+[2] = ending Alpha
+### float:time
+how long it will last
+### string:ease
+a ease in the flxTween library
+
+***
