@@ -90,7 +90,7 @@ it is ordered by what sprites are made first
 
 ***
 
-## Tools:flashObj(tag, startEndVal, time, ease)
+## Tools:flashObject(tag, startEndVal, time, ease)
 wanna flash a object?, here is a function for it  
 
 !!This is a self function!!
