@@ -14,7 +14,6 @@ The image needs to be a PNG
 This is a lua table that is used to define both the X and Y values  
 [1] = X:float    
 [2] = Y:float   
-> EX: {200, 500}    
 ### table:makeGraphic
 This is a lua table that is used to define the makeGraphic() args   
 [1] = width:float   
@@ -28,7 +27,7 @@ This is a lua table that is used to define the makeGraphic() args
 
 !!This is a self function!! 
 
-This is addAnimatedLuaSprite
+This is addAnimatedLuaSprite() but with the auto table thing
 
 ### string:tag
 This is what your sprite will be called by in lua and haxe  
@@ -40,10 +39,34 @@ The image needs to be a PNG and there needs to be a XML with the same name
 This is a lua table that is used to define both the X and Y values  
 [1] = X:float    
 [2] = Y:float   
-> EX: {200, 500} 
 ### string:spriteType
 This is not really needed most of the time so you can just leave it out alot of the time
 but if your sprite is a texture atlas put the words "tex" there
+
+***
+
+## Tools.setObjectParams(tag, scaleXY, scrollFactorXY, flipX, objectOrder, setCamera)
+
+Note: all of these values can be set to nil and it will still work 
+
+### string:tag  
+The object you want to set the following values off 
+### table:scaleXY
+This sets the tag.scale X and Y via a table  
+[1] = X:float   
+[2] = Y:float   
+### table:scrollFactorXY    
+This sets both of the setScrollFactor() args  
+[1] = X:float   
+[2] = Y:float   
+### boolean:flipX
+flips the sprite if true 
+### number:objectOrder
+sets the object order of the tag 
+### string:setCamera
+sets the camera to the string
+there 3 cameras 
+`game, hud, other`
 
 ***
 
