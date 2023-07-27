@@ -17,7 +17,7 @@ Note
 > [Variable: Directory](https://github.com/BlueColorsin/ColorsinTools/wiki/Variables#dir)  
 
 > [Variables: BeatEvents, StepEvents, SectionEvents](https://github.com/BlueColorsin/ColorsinTools/wiki/Variables#beatevents-stepevents-sectionevents)  
-### How to use 
+### How to get started
 ```lua
 Tools = require "path".."ColorsinTools"
 ```
