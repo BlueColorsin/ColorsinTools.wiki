@@ -18,7 +18,7 @@ This is a lua table that is used to define both the X and Y values
 [2] = Y:float   
 > EX: {200, 500}    
 ### table:makeGraphic
-This is a lua table that is used to define the makeGraphic() args
+This is a lua table that is used to define the makeGraphic() args   
 [1] = width:float   
 [2] = height:float   
 [3] = color:string   
