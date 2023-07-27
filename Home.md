@@ -16,4 +16,14 @@ Note
 > [Variable: Sprites](https://github.com/BlueColorsin/ColorsinTools/wiki/Variables#sprites)   
 > [Variable: Directory](https://github.com/BlueColorsin/ColorsinTools/wiki/Variables#dir)  
 
-> [Variables: BeatEvents, StepEvents, SectionEvents](https://github.com/BlueColorsin/ColorsinTools/wiki/Variables#beatevents-stepevents-sectionevents)
+> [Variables: BeatEvents, StepEvents, SectionEvents](https://github.com/BlueColorsin/ColorsinTools/wiki/Variables#beatevents-stepevents-sectionevents)  
+### How to use 
+```lua
+Tools = require "path".."ColorsinTools"
+```
+this will add the module Tools to your script    
+but if you are gonna put this into a mod do something like  
+```lua
+Tools = require "mods/"..currentModDirectory..'/(PATH TO SCRIPT)/ColorsinTools' -- PUT IN ONCREATEPOST
+```
+This will prevent the mod from breaking if the user changes the mod folder name
