@@ -1,0 +1,1 @@
+Btw this is my first time making a wiki, if there is any problems with it or the script please make a issue page or message me on discord @bluecolorsin
