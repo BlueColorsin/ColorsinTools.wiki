@@ -9,7 +9,7 @@ This is what your sprite will be called by in lua and haxe
 You can only have one of a tag so make sure you don't have many of the same tags
 ### string:image
 This string is tied together with the `Directory` var which is used to not type the path  
-The image needs to be a png
+The image needs to be a PNG 
 ### table:XY
 This is a lua table that is used to define both the X and Y values  
 [1] = X:float    
@@ -24,3 +24,25 @@ This is a lua table that is used to define the makeGraphic() args
 
 ***
 
+## Tools.makeObjectAnim(self, tag, image, XY, spriteType)
+
+!!This is a self function!! 
+
+This is addAnimatedLuaSprite
+
+### string:tag
+This is what your sprite will be called by in lua and haxe  
+You can only have one of a tag so make sure you don't have many of the same tags   
+### string:image
+This string is tied together with the `Directory` var which is used to not type the path  
+The image needs to be a PNG and there needs to be a XML with the same name 
+### table:XY
+This is a lua table that is used to define both the X and Y values  
+[1] = X:float    
+[2] = Y:float   
+> EX: {200, 500} 
+### string:spriteType
+This is not really needed most of the time so you can just leave it out alot of the time
+but if your sprite is a texture atlas put the words "tex" there
+
+***
