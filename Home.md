@@ -4,4 +4,4 @@ Where you can learn how these functions works :P
 Notes
 ```
  !!This is a self function!! means that you need to use a `:` instead of a `.` to use it
- 
+ ```
